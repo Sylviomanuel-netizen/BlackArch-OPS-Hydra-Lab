@@ -1,0 +1,4 @@
+timestamp_utc,fixture,expected,observed,classification
+2026-01-01T12:00:00Z,synthetic-local,accept,accept,baseline
+2026-01-01T12:01:00Z,synthetic-local,reject,reject,policy-check
+2026-01-01T12:02:00Z,synthetic-local,accept,accept,recovery
