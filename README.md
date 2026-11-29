@@ -7,8 +7,8 @@
   <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=archlinux">
   <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=archlinux">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=docker">
-  <img alt="OpenSSH" src="https://img.shields.io/badge/OpenSSH-101015?style=for-the-badge&amp;logoColor=E82127">
-  <img alt="Defensive Lab" src="https://img.shields.io/badge/Defensive_Lab-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="OpenSSH" src="https://img.shields.io/badge/OpenSSH-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFODIxMjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI3IiBjeT0iOCIgcj0iNSIvPjxwYXRoIGQ9Im0xMSAxMiA5IDltLTUtNSAzLTNtMCA2IDMtMyIvPjwvc3ZnPg%3D%3D">
+  <img alt="Defensive Lab" src="https://img.shields.io/badge/Defensive_Lab-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFODIxMjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSAzaDZtLTUgMHY3TDQgMTlhMSAxIDAgMCAwIDEgMmgxNGExIDEgMCAwIDAgMS0ybC02LTlWM003IDE1aDEwIi8%2BPC9zdmc%2B">
 </p>
 
 [Español](README.es.md)
